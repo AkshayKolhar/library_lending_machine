@@ -1,4 +1,4 @@
-# library_lending_machine
+
 # Library Lending System
 
 A console-based Library Lending System developed using Java. This project helps manage books, borrowers, and lending operations efficiently.
